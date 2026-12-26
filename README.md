@@ -25,5 +25,5 @@ Vi du: `SV01,Nguyen An,8.0,7.5`
 
 ## Tac gia
 - Ho ten: Cao Van Tien
-- Ma sinh vien: (dien ma SV)
+- Ma sinh vien: 2400019
 - Lop: K48
