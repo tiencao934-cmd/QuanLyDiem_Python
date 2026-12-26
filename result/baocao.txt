@@ -1,0 +1,9 @@
+DANH SACH SINH VIEN:
+SV01 | Nguyen An | Python: 8.0 | CSDL: 7.5 | TB: 7.75 | Kha
+SV02 | Tran Binh | Python: 6.5 | CSDL: 7.0 | TB: 6.75 | Kha
+SV03 | Le Chi | Python: 9.0 | CSDL: 9.5 | TB: 9.25 | Gioi
+SV04 | Pham Dung | Python: 5.0 | CSDL: 6.0 | TB: 5.5 | Trung binh
+SV05 | Hoang Giang | Python: 4.0 | CSDL: 5.0 | TB: 4.5 | Yeu
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 9.25
+Sinh vien dat ket qua cao nhat: SV03 - Le Chi

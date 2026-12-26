@@ -1,2 +1,2 @@
 # QuanLyDiem_Python
-Chuong trinh quan ly diem sinh vien don gian bang Python.
+Ung dung quan ly diem hoc tap bang Python.
